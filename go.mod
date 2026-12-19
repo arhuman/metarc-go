@@ -3,7 +3,7 @@ module github.com/arhuman/metarc-go
 go 1.26.0
 
 require (
-	github.com/klauspost/compress v1.20.5
+	github.com/klauspost/compress v1.21.0
 	github.com/spf13/cobra v1.10.2
 	github.com/zeebo/blake3 v0.3.0
 	modernc.org/sqlite v1.64.0
